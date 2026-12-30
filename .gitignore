@@ -1,0 +1,7 @@
+# folders created by other apps
+.agents/
+.claude/
+
+# system files
+.DS_Store
+__pycache__/

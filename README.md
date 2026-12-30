@@ -19,3 +19,20 @@ This project processes daily clinic data to calculate patient Length of Stay (LO
 Bash
 pip install pandas matplotlib seaborn
 python your_script_name.py
+## Interactive dashboard
+
+I turned this analysis into a web app with Streamlit, so a clinic manager can explore the data without reading code.
+
+- Pick a department from the sidebar
+- See key numbers: patients, average wait and average satisfaction
+- Hover over the chart to see each patient's ID, visit date and wait time
+
+It uses a month of mock data (November 2026, about 960 visits), made with `generate_month_data.py`.
+
+**Run it:**
+```bash
+pip install streamlit plotly pandas
+streamlit run app.py
+```
+
+**Built with:** Python, pandas, Streamlit, Plotly
