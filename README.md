@@ -35,4 +35,6 @@ pip install streamlit plotly pandas
 streamlit run app.py
 ```
 
+![Dashboard screenshot](dashboard.png)
+
 **Built with:** Python, pandas, Streamlit, Plotly

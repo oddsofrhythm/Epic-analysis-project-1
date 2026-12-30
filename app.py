@@ -2,6 +2,8 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 
+st.set_page_config(page_title="Clinic Operations Dashboard", layout="wide")
+
 st.title("Clinic Operations Dashboard")
 
 df = pd.read_csv("epic_clinic_data_month.csv")
